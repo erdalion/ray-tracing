@@ -70,3 +70,6 @@ Testing/
 
 #mac related files
 *.DS_Store
+
+#output images
+*.ppm

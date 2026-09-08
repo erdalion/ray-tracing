@@ -9,6 +9,8 @@ set ( CMAKE_CXX_EXTENSIONS        OFF )
 
 set ( RAY-TRACING
   src/main.cc
+  src/vec3.h
+  src/color.h
 )
 
 include_directories(src)
