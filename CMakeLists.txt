@@ -11,6 +11,7 @@ set ( RAY-TRACING
   src/main.cc
   src/vec3.h
   src/color.h
+  src/ray.h
 )
 
 include_directories(src)
